@@ -2,7 +2,7 @@ Welcome to finder dog "my-dog" application.
 
 # To run it locally
 
-- Clone directory locally from github repository.
+- Clone directory locally from github repository!
 - Run command `npm install` to install all dependencies.
 - Run command `npm start` to run application. 
 
